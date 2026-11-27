@@ -1,5 +1,7 @@
 # semaforo-arduino
 Um semáforo feito utilizando o Tinkercad e Arduino.
+Os 3 LEDs da esquerda representam o semáforo para carros. O LED verde fica aceso por 4 segundos. O LED amarelo fica aceso por 2 segundos. O LED vermelho fica aceso por 5 segundos. 
+Os 2 LEDs da direita representam o semáforo para pedestres. O LED vermelho dos pedestres fica aceso o tempo todo, até que quando o LED vermelho para carros se acender, ele se apagará e acenderá o LED verde de pedestres.
 
 LINK NO TINKERCAD: 
 https://www.tinkercad.com/things/fj3FVtndsRt-semaforo-semana-3
